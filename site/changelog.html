@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's new in Mergeflow</title>
+  <meta name="title-en" content="What's new in Mergeflow">
+  <meta name="title-fr" content="Nouveautés de Mergeflow">
+  <meta name="description" content="New features, improvements and fixes in each version of Mergeflow.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/icon.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="fr">Aller au contenu</span></a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon.svg" alt="" width="30" height="30">Mergeflow</a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="./#features"><span lang="en">Features</span><span lang="fr">Fonctionnalités</span></a>
+      <a href="docs.html"><span lang="en">Docs</span><span lang="fr">Docs</span></a>
+      <a class="hide-sm" href="changelog.html" aria-current="page"><span lang="en">What's new</span><span lang="fr">Nouveautés</span></a>
+      <a href="./#download"><span lang="en">Download</span><span lang="fr">Télécharger</span></a>
+      <div class="tools">
+        <button class="icon-btn" id="lang-toggle" type="button" title="Français / English"><span lang="en">FR</span><span lang="fr">EN</span></button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Light or dark theme">
+          <svg class="theme-light-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="theme-dark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap docs">
+  <nav class="toc" aria-label="Versions">
+    <p class="toc-title"><span lang="en">Versions</span><span lang="fr">Versions</span></p>
+    <ol>
+      <li data-version="1.5.1"><a href="#v1.5.1">1.5.1</a></li>
+      <li data-version="1.5.0"><a href="#v1.5.0">1.5.0</a></li>
+      <li data-version="1.4.1"><a href="#v1.4.1">1.4.1</a></li>
+      <li data-version="1.4.0"><a href="#v1.4.0">1.4.0</a></li>
+      <li data-version="1.3.0"><a href="#v1.3.0">1.3.0</a></li>
+      <li data-version="1.2.0"><a href="#v1.2.0">1.2.0</a></li>
+      <li data-version="1.1.1"><a href="#v1.1.1">1.1.1</a></li>
+      <li data-version="1.1.0"><a href="#v1.1.0">1.1.0</a></li>
+      <li data-version="1.0.0"><a href="#v1.0.0">1.0.0</a></li>
+    </ol>
+  </nav>
+
+  <!-- Add a new version at the top, both in the list above and as a <section class="release">
+       below, with an empty <time data-fill></time>. The Pages workflow
+       (.github/scripts/changelog.py) hides versions that are not published releases yet and fills
+       in the date when they are. Write version numbers here freely: this page is excluded from the
+       download-link version rewrite. Tags: tag-new, tag-improved, tag-fixed, tag-security. -->
+  <main class="doc changelog" id="main">
+    <h1><span lang="en">What's new</span><span lang="fr">Nouveautés</span></h1>
+    <p class="lead"><span lang="en">New features, improvements and fixes in each version of Mergeflow. Mergeflow updates itself, so you get them a few hours after they are published.</span><span lang="fr">Les nouvelles fonctionnalités, améliorations et corrections de chaque version de Mergeflow. Mergeflow se met à jour tout seul : vous les recevez quelques heures après leur publication.</span></p>
+
+    <section class="release" id="v1.5.1" data-version="1.5.1">
+      <div class="release-head">
+        <h2>1.5.1</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time data-fill></time>
+      </div>
+      <p class="release-title"><span lang="en">Projects as a list or by group</span><span lang="fr">Projets en liste ou par groupe</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-improved"><span lang="en">Improved</span><span lang="fr">Amélioré</span></span> <span lang="en">A toggle on the sidebar <strong>Projects</strong> row switches between projects folded by GitLab group and one flat list sorted by name. Mergeflow remembers your choice.</span><span lang="fr">Un bouton sur la ligne <strong>Projets</strong> de la barre latérale bascule entre les projets rangés par groupe GitLab et une liste simple triée par nom. Mergeflow retient votre choix.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.5.0" data-version="1.5.0">
+      <div class="release-head">
+        <h2>1.5.0</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-12-09"><span lang="en">December 9, 2026</span><span lang="fr">9 décembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Groups and AI findings on the diff</span><span lang="fr">Groupes et remarques IA sur le diff</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">Add projects by GitLab group or subgroup. Turn on <strong>Keep in sync</strong> and new projects in the group are followed as they appear; archived ones drop out.</span><span lang="fr">Ajoutez des projets par groupe ou sous-groupe GitLab. Activez <strong>Synchroniser</strong> et les nouveaux projets du groupe sont suivis dès qu'ils apparaissent ; les projets archivés sont retirés.</span></li>
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">AI review findings now show on the merge request diff, right under the lines they point to. A new <strong>Diff</strong> tab has severity filters, previous/next (N and P keys), syntax colours and a unified or split view.</span><span lang="fr">Les remarques de la revue IA s'affichent maintenant sur le diff de la merge request, juste sous les lignes concernées. Un nouvel onglet <strong>Diff</strong> propose des filtres par gravité, précédent/suivant (touches N et P), la coloration syntaxique et une vue unifiée ou côte à côte.</span></li>
+        <li><span class="tag tag-improved"><span lang="en">Improved</span><span lang="fr">Amélioré</span></span> <span lang="en">File and line references in a review (<code>path:line</code>) are links: hover to preview the lines, click to jump to them in the Diff tab.</span><span lang="fr">Les références de fichier et de ligne d'une revue (<code>chemin:ligne</code>) sont des liens : survolez pour voir les lignes, cliquez pour y aller dans l'onglet Diff.</span></li>
+        <li><span class="tag tag-improved"><span lang="en">Improved</span><span lang="fr">Amélioré</span></span> <span lang="en">Following many projects: the sidebar folds them by group with MR counts, one request per synced group replaces one per project, and saving more than 50 projects shows an estimate of the GitLab load first.</span><span lang="fr">Suivre beaucoup de projets : la barre latérale les range par groupe avec le nombre de MR, une seule requête par groupe synchronisé remplace une par projet, et enregistrer plus de 50 projets affiche d'abord une estimation de la charge sur GitLab.</span></li>
+        <li><span class="tag tag-improved"><span lang="en">Improved</span><span lang="fr">Amélioré</span></span> <span lang="en">More than three similar alerts in one group arrive as one notification that lists the merge requests.</span><span lang="fr">Plus de trois alertes semblables dans un même groupe arrivent en une seule notification qui liste les merge requests.</span></li>
+        <li><span class="tag tag-fixed"><span lang="en">Fixed</span><span lang="fr">Corrigé</span></span> <span lang="en">When GitLab asks Mergeflow to slow down, it waits and retries once, then says so clearly instead of failing silently.</span><span lang="fr">Quand GitLab demande à Mergeflow de ralentir, il attend et réessaie une fois, puis le signale clairement au lieu d'échouer sans rien dire.</span></li>
+        <li><span class="tag tag-fixed"><span lang="en">Fixed</span><span lang="fr">Corrigé</span></span> <span lang="en">Project initials in the project chooser are back to their normal size.</span><span lang="fr">Les initiales des projets dans le sélecteur de projets ont retrouvé leur taille normale.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.4.1" data-version="1.4.1">
+      <div class="release-head">
+        <h2>1.4.1</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-12-09"><span lang="en">December 9, 2026</span><span lang="fr">9 décembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Security update</span><span lang="fr">Mise à jour de sécurité</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-security"><span lang="en">Security</span><span lang="fr">Sécurité</span></span> <span lang="en">Updated Electron to 45.5.0 (Node.js 24.22.3) for the latest Chromium and Node.js security fixes, and updated dependencies with known advisories.</span><span lang="fr">Electron passe en 45.5.0 (Node.js 24.22.3) pour les derniers correctifs de sécurité de Chromium et de Node.js, et les dépendances concernées par des alertes connues sont mises à jour.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.4.0" data-version="1.4.0">
+      <div class="release-head">
+        <h2>1.4.0</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-11-17"><span lang="en">November 17, 2026</span><span lang="fr">17 novembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Review with your own LLM service</span><span lang="fr">Revue avec votre propre service LLM</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">AI review can use your own LLM service: an OpenAI-compatible gateway, Azure OpenAI, the Anthropic API or a local Ollama. No CLI needed. Mergeflow lists the available models and asks before sending a large merge request.</span><span lang="fr">La revue IA peut utiliser votre propre service LLM : une passerelle compatible OpenAI, Azure OpenAI, l'API d'Anthropic ou un Ollama local. Aucune CLI nécessaire. Mergeflow liste les modèles disponibles et demande avant d'envoyer une grosse merge request.</span></li>
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">Proxy login: AI reviews work behind company proxies that ask for a user name and password.</span><span lang="fr">Identifiant du proxy : les revues IA fonctionnent derrière les proxys d'entreprise qui demandent un nom d'utilisateur et un mot de passe.</span></li>
+        <li><span class="tag tag-improved"><span lang="en">Improved</span><span lang="fr">Amélioré</span></span> <span lang="en">Your company's root certificates are trusted for LLM service calls, so networks that inspect HTTPS work.</span><span lang="fr">Les certificats racines de votre entreprise sont acceptés pour les appels au service LLM : les réseaux qui inspectent le HTTPS fonctionnent.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.3.0" data-version="1.3.0">
+      <div class="release-head">
+        <h2>1.3.0</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-11-09"><span lang="en">November 9, 2026</span><span lang="fr">9 novembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Choose what the queue shows</span><span lang="fr">Choisissez ce que montre la file</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en"><strong>Settings › Queue rules</strong> lets you pick which merge requests show in the queue: drafts, conflicts, failed pipelines and more, with <strong>Restore defaults</strong>. You can also set how many approvals to assume when a project sets none.</span><span lang="fr"><strong>Réglages › Règles de la file</strong> permet de choisir les merge requests affichées : brouillons, conflits, pipelines échoués et plus, avec <strong>Restaurer les valeurs par défaut</strong>. Vous pouvez aussi fixer le nombre d'approbations supposé quand un projet n'en exige pas.</span></li>
+        <li><span class="tag tag-fixed"><span lang="en">Fixed</span><span lang="fr">Corrigé</span></span> <span lang="en">The "ready since" time now comes from the merge request's GitLab history, so everyone sees the same stale time. A push of new commits restarts the clock; comments and approvals don't.</span><span lang="fr">L'heure « prête depuis » vient maintenant de l'historique GitLab de la merge request : tout le monde voit la même ancienneté. Un push de nouveaux commits relance le compteur ; les commentaires et approbations, non.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.2.0" data-version="1.2.0">
+      <div class="release-head">
+        <h2>1.2.0</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-11-07"><span lang="en">November 7, 2026</span><span lang="fr">7 novembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Meet Flo</span><span lang="fr">Voici Flo</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">Flo the otter keeps you company: thinking while an AI review runs, waving on the welcome screen and an empty queue, nudging on stale merge requests.</span><span lang="fr">Flo la loutre vous tient compagnie : elle réfléchit pendant une revue IA, fait coucou sur l'écran d'accueil et quand la file est vide, et vous fait signe sur les merge requests en attente.</span></li>
+        <li><span class="tag tag-security"><span lang="en">Security</span><span lang="fr">Sécurité</span></span> <span lang="en">GitLab and Jira tokens are never sent along when a server redirects to another site.</span><span lang="fr">Les jetons GitLab et Jira ne sont plus jamais transmis quand un serveur redirige vers un autre site.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.1.1" data-version="1.1.1">
+      <div class="release-head">
+        <h2>1.1.1</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-11-05"><span lang="en">November 5, 2026</span><span lang="fr">5 novembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Security update</span><span lang="fr">Mise à jour de sécurité</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-security"><span lang="en">Security</span><span lang="fr">Sécurité</span></span> <span lang="en">Updated Electron to 45.1.0 (Node.js 24.22.1) for Chromium and Node.js security fixes, plus dependency updates.</span><span lang="fr">Electron passe en 45.1.0 (Node.js 24.22.1) pour les correctifs de sécurité de Chromium et de Node.js, avec la mise à jour des dépendances.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.1.0" data-version="1.1.0">
+      <div class="release-head">
+        <h2>1.1.0</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-11-02"><span lang="en">November 2, 2026</span><span lang="fr">2 novembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">Built-in Clean Code reviewer</span><span lang="fr">Relecteur Clean Code intégré</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">When you don't pick an agent, AI review uses Mergeflow's own Clean Code reviewer, in English or French, with findings ranked Critical, Major, Minor and Nit.</span><span lang="fr">Si vous ne choisissez pas d'agent, la revue IA utilise le relecteur Clean Code de Mergeflow, en français ou en anglais, avec des remarques classées Critique, Majeure, Mineure et Détail.</span></li>
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">Reviews can include Mermaid diagrams (flows, sequences), drawn right in the review.</span><span lang="fr">Les revues peuvent contenir des diagrammes Mermaid (flux, séquences), dessinés directement dans la revue.</span></li>
+      </ul>
+    </section>
+
+    <section class="release" id="v1.0.0" data-version="1.0.0">
+      <div class="release-head">
+        <h2>1.0.0</h2>
+        <span class="latest-badge"><span lang="en">Latest</span><span lang="fr">Dernière</span></span>
+        <time datetime="2026-11-01"><span lang="en">November 1, 2026</span><span lang="fr">1 novembre 2026</span></time>
+      </div>
+      <p class="release-title"><span lang="en">First stable release</span><span lang="fr">Première version stable</span></p>
+      <ul class="changes">
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">The queue of merge requests waiting for review, with how long each has been waiting, native notifications for new, ready and stale merge requests, an unread count on the dock or taskbar icon, and <strong>Clear all</strong>.</span><span lang="fr">La file des merge requests qui attendent une revue, avec depuis combien de temps elles attendent, des notifications natives pour les merge requests nouvelles, prêtes ou en attente, un compteur de non lus sur l'icône du Dock ou de la barre des tâches, et <strong>Tout effacer</strong>.</span></li>
+        <li><span class="tag tag-new"><span lang="en">New</span><span lang="fr">Nouveau</span></span> <span lang="en">Linked Jira tickets, teams, comment threads, and AI review with Claude Code or GitHub Copilot CLI, using review skills from your folders or the merge request's repository.</span><span lang="fr">Les tickets Jira liés, les équipes, les fils de discussion, et la revue IA avec Claude Code ou GitHub Copilot CLI, avec des skills de revue venant de vos dossiers ou du dépôt de la merge request.</span></li>
+        <li><span class="tag tag-improved"><span lang="en">Improved</span><span lang="fr">Amélioré</span></span> <span lang="en">Automatic updates on macOS and Windows.</span><span lang="fr">Mises à jour automatiques sur macOS et Windows.</span></li>
+      </ul>
+    </section>
+
+    <p class="older"><span lang="en">Looking for earlier versions? They are on the <a href="https://github.com/Iruora/mergeflow-releases/releases">Releases page</a>.</span><span lang="fr">Vous cherchez une version plus ancienne ? Elles sont sur la <a href="https://github.com/Iruora/mergeflow-releases/releases">page des versions</a>.</span></p>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Mergeflow · <span lang="en">Made by</span><span lang="fr">Créé par</span> <a href="https://arouriengineer.dev">Nidhal</a></span>
+    <span><a href="./"><span lang="en">Home</span><span lang="fr">Accueil</span></a> · <a href="docs.html"><span lang="en">Documentation</span><span lang="fr">Documentation</span></a> · <a href="https://github.com/Iruora/mergeflow-releases/releases">Releases</a> · <span lang="en">No cookies, no tracking.</span><span lang="fr">Ni cookies, ni pistage.</span></span>
+  </div>
+</footer>
+</body>
+</html>
