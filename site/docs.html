@@ -133,6 +133,7 @@
       <figure>
         <img src="assets/img/projects.webp" width="1180" height="780" loading="lazy" alt="Project chooser with search and checkboxes">
       </figure>
+      <p><span lang="en">You can also pick a whole GitLab group or subgroup you are a member of: every project under it is added. Turn on <strong>Keep in sync</strong> for a group and Mergeflow adds its new projects as they appear. In the sidebar, projects are folded by group; when they span several groups, the toggle on the <strong>Projects</strong> row switches between the grouped view and a flat list.</span><span lang="fr">Vous pouvez aussi choisir un groupe ou sous-groupe GitLab dont vous êtes membre : tous ses projets sont ajoutés. Activez <strong>Synchroniser</strong> sur un groupe et Mergeflow ajoute ses nouveaux projets dès qu'ils apparaissent. Dans la barre latérale, les projets sont rangés par groupe ; s'ils couvrent plusieurs groupes, le bouton de la ligne <strong>Projets</strong> bascule entre la vue groupée et une liste simple.</span></p>
     </section>
 
     <!-- Queue -->
@@ -272,6 +273,8 @@
         </ul>
         <h3>Mergeflow's Clean Code reviewer</h3>
         <p>When no agent is picked, Mergeflow's reviewer follows Clean Code and SOLID: a summary with a verdict, a check against the MR description and Jira ticket, Mermaid diagrams of the change, findings grouped Critical, Major, Minor and Nit with file, class, method and line, why each is a problem and how to fix it, then missing tests. It writes in the app's language.</p>
+        <h3>Findings on the diff</h3>
+        <p>The review window has a <strong>Review</strong> tab and a <strong>Diff</strong> tab. The Diff tab shows the MR changes the review looked at, with each finding placed on its line, coloured by severity, in unified or split view. File and line references in the review are links: hover one for a preview, click it to jump to that line in the diff.</p>
         <p>While the review runs, Flo the otter thinks it over in the review window. You can keep working: Mergeflow tells you when the review is ready.</p>
         <h3 id="llm-api">Your own LLM service</h3>
         <p>For teams that would rather not use the account signed in to a local CLI, Mergeflow can send the review to an LLM API directly. Choose <strong>Your LLM service (API)</strong> as the provider in <strong>Settings › AI review</strong>, then fill in:</p>
@@ -310,6 +313,8 @@
         </ul>
         <h3>Le relecteur Clean Code de Mergeflow</h3>
         <p>Sans agent, le relecteur de Mergeflow suit Clean Code et SOLID : un résumé avec un verdict, une vérification par rapport à la description de la MR et au ticket Jira, des diagrammes Mermaid du changement, des remarques classées Critical, Major, Minor et Nit avec fichier, classe, méthode et ligne, pourquoi c'est un problème et comment le corriger, puis les tests manquants. Il écrit dans la langue de l'application.</p>
+        <h3>Les remarques sur le diff</h3>
+        <p>La fenêtre de revue a un onglet <strong>Revue</strong> et un onglet <strong>Diff</strong>. L'onglet Diff montre les changements de la MR relus, avec chaque remarque placée sur sa ligne, colorée selon sa gravité, en vue unifiée ou côte à côte. Les références fichier et ligne de la revue sont des liens : survolez-en une pour un aperçu, cliquez pour aller à cette ligne du diff.</p>
         <p>Pendant la revue, Flo la loutre réfléchit dans la fenêtre de revue. Vous pouvez continuer à travailler : Mergeflow vous prévient quand la revue est prête.</p>
         <h3 id="llm-api-fr">Votre propre service LLM</h3>
         <p>Pour les équipes qui préfèrent ne pas utiliser le compte connecté à une CLI locale, Mergeflow peut envoyer la revue directement à une API de LLM. Choisissez <strong>Votre service LLM (API)</strong> comme fournisseur dans <strong>Réglages › Revue IA</strong>, puis renseignez :</p>
