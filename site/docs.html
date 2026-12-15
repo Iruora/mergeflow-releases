@@ -270,7 +270,8 @@
         <ul>
           <li><strong>An agent</strong>, from <code>~/.claude/agents/</code> or <code>~/.copilot/agents/*.agent.md</code>, or none to use Mergeflow's own reviewer. The agent in Settings is the default, and Mergeflow remembers the one you pick for each MR.</li>
           <li><strong>A skill</strong>, from <code>~/.claude/skills/&lt;name&gt;/SKILL.md</code>, <code>~/.copilot/skills/</code>, extra folders you add in <strong>Settings › AI review › Skill folders</strong>, or skills committed in the MR's own repository. Mergeflow adds the SKILL.md instructions to the prompt; scripts and reference files are not used.</li>
-          <li><strong>A base branch</strong>: the MR's target branch by default, or any other remote branch.</li>
+          <li><strong>A model</strong>, typed or picked with <strong>Browse</strong>. The model in Settings is the default, and Mergeflow remembers the one you pick for each MR. Copilot CLI and your LLM service list their models; Claude Code offers its aliases (<code>sonnet</code>, <code>opus</code>…) or the models your organization allows.</li>
+          <li><strong>A base branch</strong>: the MR's target branch is shown and used by default. Click <strong>Change</strong> to search and pick any other remote branch.</li>
         </ul>
         <h3>Mergeflow's Clean Code reviewer</h3>
         <p>When no agent is picked, Mergeflow's reviewer follows Clean Code and SOLID: a summary with a verdict, a check against the MR description and Jira ticket, Mermaid diagrams of the change, findings grouped Critical, Major, Minor and Nit with file, class, method and line, why each is a problem and how to fix it, then missing tests. It writes in the app's language.</p>
@@ -282,7 +283,7 @@
         <ul>
           <li><strong>Protocol</strong>: <em>Anthropic Messages</em>, or <em>OpenAI-compatible (Chat Completions)</em>, which covers OpenAI, Azure OpenAI, Mistral, OpenRouter, LiteLLM, vLLM, Ollama, LM Studio and most company gateways.</li>
           <li><strong>Address</strong>: the API's base address, such as <code>https://api.anthropic.com</code> or <code>https://api.openai.com/v1</code>. It must use https, except for a server on your own computer (<code>http://localhost:11434/v1</code> for Ollama).</li>
-          <li><strong>Model</strong>: type it exactly as your service names it, or click <strong>List models</strong> to pick one. With Azure OpenAI, type the deployment name.</li>
+          <li><strong>Model</strong>: type it exactly as your service names it, or click <strong>Browse</strong> to pick one. With Azure OpenAI, type the deployment name.</li>
           <li><strong>Key header</strong> and <strong>API key</strong>: the protocol default (<code>x-api-key</code> or <code>Authorization: Bearer</code>), <code>api-key</code> for Azure, or none for a local server. <strong>Extra headers</strong> are for gateways that need an organization or project id.</li>
           <li><strong>Max input</strong> and <strong>Max output</strong>, in tokens. A diff too large for the model is cut to fit, and the review lists the files left out.</li>
           <li><strong>Ask before sending more than</strong>: above this size (50,000 tokens by default), the review waits for your OK. The window shows how many tokens go to which host and which files are sent, with <strong>Send</strong> and <strong>Cancel</strong>. Anthropic counts exactly; other services are estimated from the size.</li>
@@ -310,7 +311,8 @@
         <ul>
           <li><strong>Un agent</strong>, depuis <code>~/.claude/agents/</code> ou <code>~/.copilot/agents/*.agent.md</code>, ou aucun pour utiliser le relecteur de Mergeflow. L'agent des Réglages est celui par défaut, et Mergeflow retient celui choisi pour chaque MR.</li>
           <li><strong>Un skill</strong>, depuis <code>~/.claude/skills/&lt;nom&gt;/SKILL.md</code>, <code>~/.copilot/skills/</code>, les dossiers ajoutés dans <strong>Réglages › Revue IA › Dossiers de skills</strong>, ou les skills présents dans le dépôt de la MR. Mergeflow ajoute les instructions du SKILL.md au prompt ; les scripts et fichiers de référence ne sont pas utilisés.</li>
-          <li><strong>Une branche de base</strong> : la branche cible de la MR par défaut, ou toute autre branche distante.</li>
+          <li><strong>Un modèle</strong>, saisi ou choisi avec <strong>Parcourir</strong>. Le modèle des Réglages est celui par défaut, et Mergeflow retient celui choisi pour chaque MR. Copilot CLI et votre service LLM listent leurs modèles ; Claude Code propose ses alias (<code>sonnet</code>, <code>opus</code>…) ou les modèles autorisés par votre organisation.</li>
+          <li><strong>Une branche de base</strong> : la branche cible de la MR est affichée et utilisée par défaut. Cliquez sur <strong>Changer</strong> pour chercher et choisir une autre branche distante.</li>
         </ul>
         <h3>Le relecteur Clean Code de Mergeflow</h3>
         <p>Sans agent, le relecteur de Mergeflow suit Clean Code et SOLID : un résumé avec un verdict, une vérification par rapport à la description de la MR et au ticket Jira, des diagrammes Mermaid du changement, des remarques classées Critical, Major, Minor et Nit avec fichier, classe, méthode et ligne, pourquoi c'est un problème et comment le corriger, puis les tests manquants. Il écrit dans la langue de l'application.</p>
@@ -322,7 +324,7 @@
         <ul>
           <li><strong>Protocole</strong> : <em>Anthropic Messages</em>, ou <em>Compatible OpenAI (Chat Completions)</em>, qui couvre OpenAI, Azure OpenAI, Mistral, OpenRouter, LiteLLM, vLLM, Ollama, LM Studio et la plupart des passerelles d'entreprise.</li>
           <li><strong>Adresse</strong> : l'adresse de base de l'API, comme <code>https://api.anthropic.com</code> ou <code>https://api.openai.com/v1</code>. Elle doit être en https, sauf pour un serveur sur votre ordinateur (<code>http://localhost:11434/v1</code> pour Ollama).</li>
-          <li><strong>Modèle</strong> : saisissez-le exactement comme votre service le nomme, ou cliquez sur <strong>Lister les modèles</strong> pour en choisir un. Avec Azure OpenAI, saisissez le nom du déploiement.</li>
+          <li><strong>Modèle</strong> : saisissez-le exactement comme votre service le nomme, ou cliquez sur <strong>Parcourir</strong> pour en choisir un. Avec Azure OpenAI, saisissez le nom du déploiement.</li>
           <li><strong>En-tête de la clé</strong> et <strong>Clé d'API</strong> : celui du protocole (<code>x-api-key</code> ou <code>Authorization: Bearer</code>), <code>api-key</code> pour Azure, ou aucun pour un serveur local. Les <strong>en-têtes supplémentaires</strong> servent aux passerelles qui demandent un identifiant d'organisation ou de projet.</li>
           <li><strong>Entrée max</strong> et <strong>Sortie max</strong>, en tokens. Un diff trop grand pour le modèle est coupé, et la revue liste les fichiers laissés de côté.</li>
           <li><strong>Demander avant d'envoyer plus de</strong> : au-delà de cette taille (50 000 tokens par défaut), la revue attend votre accord. La fenêtre indique combien de tokens partent vers quel hôte et quels fichiers sont envoyés, avec <strong>Envoyer</strong> et <strong>Annuler</strong>. Anthropic compte exactement ; pour les autres services, c'est une estimation d'après la taille.</li>
